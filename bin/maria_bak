@@ -45,6 +45,8 @@ tmpdir=$home/tmp
 
 logf=$home/log/$progname.log
 
+umask 077
+
 # cmds
 
 mariadb=/usr/bin/mariadb
